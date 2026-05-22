@@ -1,0 +1,259 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hima Bindhu Portfolio</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#f5f7fb;
+      color:#333;
+      line-height:1.6;
+    }
+
+    header{
+      background:linear-gradient(135deg,#4b6cb7,#182848);
+      color:white;
+      text-align:center;
+      padding:60px 20px;
+    }
+
+    header h1{
+      font-size:48px;
+    }
+
+    header p{
+      font-size:20px;
+      margin-top:10px;
+    }
+
+    nav{
+      background:#fff;
+      padding:15px;
+      text-align:center;
+      box-shadow:0 2px 5px rgba(0,0,0,0.1);
+      position:sticky;
+      top:0;
+    }
+
+    nav a{
+      text-decoration:none;
+      color:#333;
+      margin:0 15px;
+      font-weight:bold;
+    }
+
+    nav a:hover{
+      color:#4b6cb7;
+    }
+
+    section{
+      padding:50px 10%;
+    }
+
+    h2{
+      color:#182848;
+      margin-bottom:20px;
+      font-size:32px;
+    }
+
+    .card{
+      background:white;
+      padding:25px;
+      margin-bottom:20px;
+      border-radius:12px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    ul{
+      margin-left:20px;
+    }
+
+    .skills span{
+      display:inline-block;
+      background:#4b6cb7;
+      color:white;
+      padding:10px 15px;
+      border-radius:20px;
+      margin:8px;
+    }
+
+    footer{
+      background:#182848;
+      color:white;
+      text-align:center;
+      padding:20px;
+    }
+
+    .contact a{
+      color:#4b6cb7;
+      text-decoration:none;
+    }
+
+    .project-title{
+      color:#4b6cb7;
+      font-size:22px;
+      margin-bottom:10px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>B Himabindhu</h1>
+    <p>AI & ML Undergraduate | Python Developer | ML Enthusiast</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+
+    <div class="card">
+      <p>
+        I am an AI & ML undergraduate passionate about Machine Learning,
+        NLP, and intelligent systems. I enjoy building AI-driven applications
+        and solving real-world problems using technology.
+      </p>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+
+    <div class="card">
+      <h3>Vignan Institute of Technology and Science</h3>
+      <p>B.Tech in CSE (AI & ML)</p>
+      <p>2023 - Present | CGPA: 8.9/10</p>
+    </div>
+
+    <div class="card">
+      <h3>Narayana Junior College</h3>
+      <p>Intermediate (MPC)</p>
+      <p>2021 - 2023 | 96.5%</p>
+    </div>
+
+    <div class="card">
+      <h3>Sree Aditya Concept School</h3>
+      <p>SSC</p>
+      <p>2021 | CGPA: 10/10</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Technical Skills</h2>
+
+    <div class="card skills">
+      <span>Python</span>
+      <span>SQL</span>
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+      <span>Machine Learning</span>
+      <span>NLP</span>
+      <span>TensorFlow</span>
+      <span>Scikit-learn</span>
+      <span>Pandas</span>
+      <span>NumPy</span>
+      <span>LangChain</span>
+      <span>Power BI</span>
+      <span>Tableau</span>
+      <span>Git</span>
+      <span>MySQL</span>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="card">
+      <h3 class="project-title">Smart Traffic Route Optimization</h3>
+
+      <ul>
+        <li>Developed a traffic route optimization system using BFS algorithm.</li>
+        <li>Predicted traffic congestion using machine learning.</li>
+        <li>Recommended optimized travel routes with reduced travel time.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3 class="project-title">AI Chatbot for Company Documents</h3>
+
+      <ul>
+        <li>Built an AI chatbot for answering queries from PDFs and documents.</li>
+        <li>Used RAG, vector embeddings, and FAISS database.</li>
+        <li>Integrated NLP and LLM technologies for smart responses.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3 class="project-title">AI Notes Summarizer</h3>
+
+      <ul>
+        <li>Created an AI-based text summarization system.</li>
+        <li>Implemented NLP and transformer models.</li>
+        <li>Generated concise summaries from lengthy notes.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="certificates">
+    <h2>Certificates</h2>
+
+    <div class="card">
+      <ul>
+        <li>Programming with Java – NPTEL</li>
+        <li>Introduction to Machine Learning – NPTEL</li>
+        <li>Gen AI 101 – NASSCOM Future Skills Prime</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+
+    <div class="card contact">
+      <p><strong>Email:</strong> himabindhubashipaka@gmail.com</p>
+
+      <p>
+        <strong>LinkedIn:</strong>
+        <a href="https://www.linkedin.com/" target="_blank">
+          View Profile
+        </a>
+      </p>
+
+      <p>
+        <strong>GitHub:</strong>
+        <a href="https://github.com/himabindhu1130" target="_blank">
+          github.com/himabindhu1130
+        </a>
+      </p>
+
+      <p><strong>Location:</strong> Hyderabad, Telangana, India</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 B Himabindhu | Portfolio Website</p>
+  </footer>
+
+</body>
+</html>
+```
